@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Airo — Cybersecurity Console",
+  "short_name": "Airo",
+  "description": "AI-powered phishing scanner, SHA-256 file analyzer, client-side PII redaction, and device security posture advisor.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="airo-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="airo-rim" x1="20" y1="14" x2="108" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#0B0F14"/>
+  <path d="M64 14L106 30.5V60.5C106 86 88.5 106.5 64 114.5C39.5 106.5 22 86 22 60.5V30.5L64 14Z" fill="url(#airo-bg)" stroke="url(#airo-rim)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M64 36L89 85H77L64 58L51 85H39L64 36Z" fill="#FFFFFF"/>
+  <path d="M64 69L72 77L64 85L56 77L64 69Z" fill="#60A5FA"/>
+</svg>

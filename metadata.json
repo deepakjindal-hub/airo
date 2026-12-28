@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind",
+  "description": "An offline-first AI study assistant for desktop and mobile that summarizes PDFs and images, streams study chat, and builds spaced-repetition flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
